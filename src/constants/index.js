@@ -1,7 +1,7 @@
 import {
-  mobile,
   backend,
   creator,
+  mobile,
   web,
   javascript,
   html,
@@ -22,288 +22,198 @@ import {
 } from "../assets";
 
 export const navLinks = [
-  {
-    id: "linkedin",
-    icon: "/linkedin.png", 
-    url: "https://www.linkedin.com/in/immunnapandit/",
-  },
-  {
-    id: "github",
-    icon: "/github.png", 
-    url: "https://github.com/immunnapandit",
-  },
-  {
-    id: "email",
-    icon: "/mail.png", 
-    url: "mailto:munnamkpandit@gmail.com",
-  },
-  {
-    id: "about",
-    title: "About",
-  },
-  {
-    id: "work",
-    title: "Work",
-  },
-  {
-    id: "contact",
-    title: "Contact",
-  },
+  { id: "about", title: "Profile" },
+  { id: "work", title: "Leadership" },
+  { id: "services", title: "Services" },
+  { id: "contact", title: "Contact" },
 ];
+
+export const contactEmail = "Outsourcing.bookkeepermitesh@gmail.com";
 
 const services = [
   {
-    title: "Software Engineer",
+    title: "Group CFO Leadership",
     icon: web,
+    summary:
+      "Executive finance leadership for governance, growth, reporting discipline, capital allocation, and board-level decision support.",
   },
   {
-    title: "Technical Consultant",
+    title: "Virtual CFO & Controller",
     icon: mobile,
+    summary:
+      "Scalable finance leadership for startups, SMEs, PE-backed businesses, and multinational teams needing senior oversight.",
   },
   {
-    title: "Software Developer",
+    title: "Global Accounting Operations",
     icon: backend,
+    summary:
+      "End-to-end R2R, P2P, O2C, payroll, fixed assets, intercompany, statutory reporting, and multi-entity consolidation.",
   },
   {
-    title: "Blogger",
+    title: "Finance Transformation",
     icon: creator,
+    summary:
+      "ERP implementation, automation, KPI reporting, SOPs, internal controls, and shared services operating model design.",
   },
 ];
 
 const technologies = [
-  {
-    name: "HTML 5",
-    icon: html,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
-  },
-  {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "python",
-    icon: python,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
+  { name: "IFRS", icon: html },
+  { name: "US GAAP", icon: javascript },
+  { name: "Ind AS", icon: reactjs },
+  { name: "FP&A", icon: tailwind },
+  { name: "ERP", icon: nodejs },
+  { name: "Treasury", icon: mongodb },
+  { name: "Controls", icon: python },
+  { name: "Governance", icon: git },
 ];
 
 const experiences = [
   {
-    title: "Technical Consultant",
-    company_name: "AtiSunya Pvt. Ltd. | On-Site | Noida, India",
+    title: "Group Chief Financial Officer",
+    company_name: "Current executive leadership mandate",
     icon: brik,
-    iconBg: "#708090",
-    date: "Jan 2024 – Present",
+    iconBg: "#1f2937",
+    date: "Current",
     points: [
-      "Assisted in designing and developing custom features in Dynamics 365FO using X++, ensuring alignment with business requirements.",
-      "Worked on integrating external applications with Dynamics 365FO using OData services, supporting data exchange and API-based interactions.",
-      "Assisted in designing and configuring Electronic Reporting (ER) frameworks to generate business reports and comply with regulatory requirements.",
-      "Designed and implemented frontend interfaces using React, Next.js, and Radix UI for performance and accessibility.",
-      "Participated in code reviews, performed unit testing, and helped troubleshoot issues to improve solution quality."
+      "Leading group finance strategy, governance, controllership, reporting cadence, working capital discipline, and executive decision support.",
+      "Partnering with leadership teams to improve profitability, strengthen compliance, and build scalable finance infrastructure.",
+      "Overseeing finance operations across accounting, FP&A, consolidation, treasury, audit, taxation, and statutory reporting.",
     ],
   },
   {
-    title: "M and S Engineer",
-    company_name: "GE Vernova | On-Site | Noida, India",
+    title: "Senior Director - Global Finance",
+    company_name: "US-based multinational organization",
     icon: liu,
-    iconBg: "#383E56",
-    date: "Aug 2023 – Dec 2023",
+    iconBg: "#334155",
+    date: "Prior leadership role",
     points: [
-      "Skillfully diagnosed and resolved hardware and software issues for end-users, ensuring minimal downtime and maximum productivity.",
-      "Managed and configured servers to optimize performance and security, over-seeing software installations, updates, and patch management to maintain syste",
-      "Efficiently troubleshot and resolved network-related issues, including those involving switches, firewalls, routers, and servers, to ensure seamless connectivity and network performance."
+      "Managed global finance operations supporting North America, Europe, and APAC with cross-functional teams of up to 150 finance professionals.",
+      "Drove standardization across accounting close, management reporting, internal controls, compliance, and finance service delivery.",
+      "Collaborated with business leaders on budgeting, forecasting, performance analysis, and operational finance priorities.",
     ],
   },
-  
   {
-    title: "Bachelor of Technology",
-    company_name: "IES College of Technology | Bhopal | India",
+    title: "Director - Global Finance",
+    company_name: "Multinational finance operations and shared services",
     icon: nirma,
-    iconBg: "#383E56",
-    date: "Aug 2019 – May 2023",
+    iconBg: "#475569",
+    date: "Prior leadership role",
     points: [
-      "Computer Science and Enginnering",
-      "CGPA: 8.23 / 10.0",
+      "Built scalable finance teams across GCC and shared services environments for manufacturing, staffing, export, and service-led businesses.",
+      "Led ERP implementation, process automation, KPI development, SOP enhancement, and finance organization restructuring.",
+      "Supported audit management, tax compliance, revenue recognition, financial due diligence, and integration initiatives.",
     ],
   },
 ];
 
 const testimonials = [
-  // Uncomment and customize as needed
-  /*
   {
-    title: "AI For Everyone",
-    organization: "Coursera - Andrew Ng",
-    icon: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Coursera_logo.svg",
-    date: "March 2024",
-    certificate_link: "https://coursera.org/verify/your-certificate-id",
+    metric: "19+",
+    label: "Years of progressive finance leadership",
   },
-  */
+  {
+    metric: "150",
+    label: "Finance professionals led across global teams",
+  },
+  {
+    metric: "3",
+    label: "Major reporting frameworks: IFRS, US GAAP, Ind AS",
+  },
 ];
 
 const projects = [
   {
-    name: "Study Notion EduTech Project",
+    name: "Outsourced Accounting & Bookkeeping",
     description:
-      "Contributed to the front-end development of StudyNotion, an interactive learning platform catering to students and instructors.Utilized HTML, CSS, JavaScript, and React.js to create intuitive and engaging userinterfaces.Developed key pages for students, including the homepage, course list, wish list, and cart checkout, optimizing user journey.",
+      "Reliable monthly accounting, close support, reconciliations, ledger hygiene, AP, AR, payroll coordination, and management-ready books.",
     tags: [
-      {
-        name: "ReactJs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "JavaScript",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Html",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "Tailwindcss",
-        color: "pink-text-gradient",
-      },
+      { name: "Startups", color: "blue-text-gradient" },
+      { name: "SMEs", color: "green-text-gradient" },
+      { name: "CPA Firms", color: "orange-text-gradient" },
     ],
     image: match,
-    source_code_link: "https://github.com/immunnapandit/StudyNotion",
   },
   {
-    name: "Food Junction App",
+    name: "Financial Reporting & Consolidation",
     description:
-      "Developed a responsive web application using React.js to display restaurant information.Successfully integrated the Swiggy.com API, a comprehensive source of real-time data on various restaurants.This integration allowed the application to dynamically fetch and display up-to-date information, ensuring a seamlessuser experience.",
+      "Multi-entity reporting, group consolidation, statutory schedules, variance analysis, board packs, and accurate stakeholder reporting.",
     tags: [
-      {
-        name: "React.js",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "JavaScript",
-        color: "green-text-gradient",
-      },
-      {
-        name: "OpenAI",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "MongoDB",
-        color: "blue-text-gradient",
-      },
+      { name: "IFRS", color: "blue-text-gradient" },
+      { name: "US GAAP", color: "green-text-gradient" },
+      { name: "Ind AS", color: "orange-text-gradient" },
     ],
     image: book,
-    source_code_link: "https://github.com/immunnapandit/Food_Junction_App",
   },
   {
-    name: "Movie Recommendation System Using Auto Encoders",
+    name: "FP&A, Budgeting & Forecasting",
     description:
-      "Created a movie recommendation system using Auto Encoders, applying the Embarrassingly Shallow Auto Encoders algorithm for improved performance. Evaluated across datasets like Netflix and Million Songs.",
+      "Operating plans, rolling forecasts, cash flow visibility, KPI dashboards, profitability analysis, and leadership performance reviews.",
     tags: [
-      {
-        name: "Python",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "MongoDB",
-        color: "green-text-gradient",
-      },
-      {
-        name: "css",
-        color: "pink-text-gradient",
-      },
+      { name: "Planning", color: "blue-text-gradient" },
+      { name: "Forecasting", color: "green-text-gradient" },
+      { name: "KPIs", color: "orange-text-gradient" },
     ],
     image: movie,
-    source_code_link: "https://github.com/",
   },
   {
-    name: "E-Commerce Platform for Custom Jewelry",
+    name: "M&A, Controls & Transformation",
     description:
-      "Built a full-featured e-commerce platform with Stripe-based secure checkout, SSR enabled Next.js pages, and MongoDB backend.      Implemented advanced search and filtering using Elasticsearch and aggregation pipelines for personalized product discovery.Designed an admin dashboard for inventory, orders, and analytics with real-time data management.Deployed on Vercel with optimized performance settings, improving SEO and reducing load times by over 40%.",
-      tags: [
-      {
-        name: "Python",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "MongoDB",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Next.js",
-        color: "pink-text-gradient",
-      },
+      "Financial due diligence, post-merger integration support, ERP implementation, internal controls, SOP development, and finance process outsourcing.",
+    tags: [
+      { name: "M&A", color: "blue-text-gradient" },
+      { name: "ERP", color: "green-text-gradient" },
+      { name: "Controls", color: "orange-text-gradient" },
     ],
     image: custom,
-    source_code_link: "https://github.com/",
   },
-  
 ];
 
 const certifications = [
   {
-    name: "Microsoft Azure Fundamentals",
-    provider: "Microsoft",
+    name: "Financial Leadership",
+    provider: "CFO Office",
     description:
-      "AZ 900: Builds basic knowledge of cloud concepts, Azure services, security, pricing, and support for a solid Azure foundation. Also helps understand how Azure fits into real-world business scenarios.",
-    cert_link: "/Microsoft Azure Fundamentals.pdf",
-    image: "/Microsoft Azure Fundamental.png",
+      "FP&A, budgeting, forecasting, controllership, reporting, consolidation, treasury, revenue recognition, and strategic business partnering.",
   },
   {
-    name: "Microsoft Azure Data Fundamentals",
-    provider: "Microsoft",
+    name: "Global Operations",
+    provider: "GCC and Shared Services",
     description:
-      "DP 900: Provides basic knowledge of core data concepts, Azure data services, and how to work with relational, non-relational, and analytics solutions.",
-    cert_link: "/Microsoft Azure Data Fundamentals.pdf",
-    image: "/Azure Data Fundamental.png",
+      "R2R, P2P, O2C, payroll, fixed assets, intercompany accounting, statutory reporting, and multi-region finance delivery.",
   },
   {
-    name: "Microsoft Azure AI Fundamentals",
-    provider: "Microsoft",
+    name: "Governance & Compliance",
+    provider: "IFRS, US GAAP, Ind AS",
     description:
-      "AI 900: Azure AI Fundamentals provides basic knowledge of AI concepts, Azure AI services, and how to use them for real-world solutions without deep technical skills.",
-    cert_link: "/Azure AI Fundamentals.pdf",
-    image: "/Azure AI Fundamental.png",
+      "Audit management, taxation, internal controls, SOPs, financial due diligence, and compliance-ready finance processes.",
   },
   {
-    name: "Microsoft 365 Fundamentals",
-    provider: "Microsoft",
+    name: "Transformation",
+    provider: "ERP, Automation, Reporting",
     description:
-    "MS 900: Introduces Microsoft 365 concepts, services, security, compliance, and pricing for understanding cloud productivity solutions. Also helps understand how Microsoft 365 supports business needs. offers foundational knowledge of Microsoft 365 services compliance, and pricing to support organizational productivity.",
-    cert_link: "/Microsoft 365 Fundamentals.pdf",
-    image: "/Microsoft 365 Fundamentals.png",
+      "ERP implementation, process standardization, automation, KPI development, and finance operating model redesign.",
   },
-  {
-    name: "Microsoft Power Platform Fundamentals",
-    provider: "Microsoft",
-    description:   
-      "PL 900: Covers core Power Platform concepts, components, and capabilities for building business solutions with low-code/no-code tools also helps understand how Power Platform integrates with Microsoft 365 and Dynamics 365.",
-    cert_link: "/Microsoft Power Platform Fundamentals.pdf",
-    image: "/Microsoft Power Platform Fundamentals.png",
-  },
-  {
-    name: "Dynamics 365: Finance and Operations Apps Developer Associate",
-    provider: "Microsoft",
-    description:
-      "MB 500: Validates skills in developing and customizing Dynamics 365 Finance and Operations apps, including X++ programming, data management, and integrations.",
-    cert_link: "/Dynamics 365 Finance and Operations Apps Developer Associate.pdf",
-    image: "/Dynamics 365 Finance and Operations Apps Developer Associate.png",
-  }
 ];
 
-export { services, technologies, experiences, testimonials, projects, certifications, };
+const markets = [
+  "United States",
+  "Canada",
+  "United Kingdom",
+  "Australia",
+  "Middle East",
+  "North America",
+  "Europe",
+  "APAC",
+];
+
+export {
+  services,
+  technologies,
+  experiences,
+  testimonials,
+  projects,
+  certifications,
+  markets,
+  probuddy,
+};

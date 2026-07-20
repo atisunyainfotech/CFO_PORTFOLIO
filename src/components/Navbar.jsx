@@ -46,8 +46,8 @@ const Navbar = () => {
         >
           <img src={logo} alt='logo' className='w-9 h-9 object-contain' />
           <p className='text-white text-[18px] font-bold cursor-pointer flex '>
-            Munna &nbsp;
-            <span className='sm:block hidden'> | Software Engineer </span>
+            Mitesh Dutt &nbsp;
+            <span className='sm:block hidden'> | Finance & Accounting Leader </span>
           </p>
         </Link>
 

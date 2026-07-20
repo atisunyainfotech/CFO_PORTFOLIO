@@ -7,11 +7,11 @@ import { services } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
 
-const ServiceCard = ({ index, title, icon }) => (
-  <Tilt className='xs:w-[250px] w-full'>
+const ServiceCard = ({ index, title, icon, summary }) => (
+  <Tilt className='xs:w-[260px] w-full'>
     <motion.div
       variants={fadeIn("right", "spring", index * 0.5, 0.75)}
-      className='w-full green-pink-gradient p-[1px] rounded-[20px] shadow-card'
+      className='w-full border border-white/10 bg-white/[0.04] p-[1px] shadow-card'
     >
       <div
         options={{
@@ -19,17 +19,18 @@ const ServiceCard = ({ index, title, icon }) => (
           scale: 1,
           speed: 450,
         }}
-        className='bg-tertiary rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col'
+        className='min-h-[290px] bg-[#101827] px-7 py-7 flex flex-col'
       >
         <img
           src={icon}
-          alt='web-development'
-          className='w-16 h-16 object-contain'
+          alt={title}
+          className='w-14 h-14 object-contain'
         />
 
-        <h3 className='text-white text-[20px] font-bold text-center'>
+        <h3 className='mt-7 text-white text-[20px] font-bold'>
           {title}
         </h3>
+        <p className='mt-4 text-secondary text-[14px] leading-6'>{summary}</p>
       </div>
     </motion.div>
   </Tilt>
@@ -39,18 +40,30 @@ const About = () => {
   return (
     <>
       <motion.div variants={textVariant()}>
-        <p className={styles.sectionSubText}>Introduction</p>
-        <h2 className={styles.sectionHeadText}>Overview.</h2>
+        <p className={styles.sectionSubText}>Executive Profile</p>
+        <h2 className={styles.sectionHeadText}>CFO Leadership Built for Scale.</h2>
       </motion.div>
 
       <motion.p
         variants={fadeIn("", "", 0.1, 1)}
-        className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
+        className='mt-5 text-secondary text-[17px] max-w-5xl leading-[30px]'
       >
-        Versatile Software Developer with strong expertise in C, Java, Python, JavaScript (React.js), and X++, along with solid skills in SQL, HTML, and CSS. 
-        Experienced in working with Microsoft Azure, Dynamics 365 Finance & Operations, Lifecycle Services (LCS), and Azure DevOps to deliver efficient, business-focused solutions. 
-        Skilled in using Git, GitHub, WordPress, and Visual Studio to design, develop, and deploy high-quality applications. Adept at customizing ERP systems, building interactive web interfaces, and integrating cloud-based tools to improve workflows. 
-        Committed to creating solutions that are simple, effective, and user-friendly while ensuring smooth collaboration across teams!.
+        Mitesh Dutt is a seasoned Global Finance Leader with deep experience across
+        multinational organizations, GCCs, shared service centers, manufacturing,
+        staffing, and export industries. His leadership spans FP&A, budgeting,
+        forecasting, controllership, global accounting operations, financial reporting,
+        group consolidation, treasury, working capital optimization, internal controls,
+        audit management, taxation, compliance, ERP implementation, finance
+        transformation, M&A support, and strategic business partnering.
+      </motion.p>
+      <motion.p
+        variants={fadeIn("", "", 0.2, 1)}
+        className='mt-5 text-secondary text-[17px] max-w-5xl leading-[30px]'
+      >
+        Alongside executive finance leadership, he is building a Global Outsourced
+        Finance & Accounting Practice that serves as an extension of client finance
+        teams for startups, SMEs, CPA firms, accounting firms, private equity-backed
+        businesses, and multinational companies.
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>
